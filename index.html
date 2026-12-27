@@ -17,8 +17,8 @@
 </head>
 <body class="home-editorial">
 
-    <!-- NAVIGATION ÉPURÉE -->
-    <nav class="ed-navbar" id="navbar">
+    <!-- NAVIGATION (transparente sur la vidéo puis blanc minéral flouté au scroll) -->
+    <nav class="ed-navbar ed-navbar--hero" id="navbar">
         <a href="index.html" class="ed-logo" aria-label="Club EMI Génie Civil - Accueil">
             <img src="assets/images/club_emi_genie_civil-removebg-preview.png" alt="Logo Club EMI Génie Civil">
         </a>
@@ -28,87 +28,82 @@
             <li><a href="activites.html">Activités</a></li>
             <li><a href="ressources.html">Ressources</a></li>
             <li><a href="galerie.html">Galerie</a></li>
-            <li><a href="index.html#recrutement">Recrutement</a></li>
-            <li><a href="#contact" class="ed-nav-cta">Sponsoring</a></li>
+            <li><a href="recrutement.html">Recrutement</a></li>
+            <li><a href="sponsoring.html" class="ed-nav-cta">Sponsoring</a></li>
         </ul>
     </nav>
 
-    <!-- HERO ÉDITORIAL ASYMÉTRIQUE -->
-    <header class="ed-hero">
+    <!-- HERO PLEIN ÉCRAN AVEC VIDÉO D'ARRIÈRE-PLAN -->
+    <header class="ed-hero-video">
+        <video autoplay muted loop playsinline preload="auto" poster="assets/images/competition-1.jpg" class="ed-hero-video-bg">
+            <source src="assets/images/background-hero.mp4" type="video/mp4">
+        </video>
+        <div class="ed-hero-video-overlay"></div>
+
         <div class="ed-container">
-            <div class="ed-hero-grid">
-                <div class="ed-hero-copy">
-                    <h1 class="ed-hero-title">Club EMI<br>Génie Civil</h1>
-                    <p class="ed-hero-lead">
-                        École Mohammadia d'Ingénieurs, Rabat — Formation, ouvrages d'art et projets terrain.
-                    </p>
-                    <div class="ed-hero-actions">
-                        <a href="#jgc" class="ed-btn-primary">12ème Édition JGC</a>
-                        <a href="activites.html" class="ed-link-underline">Explorer nos activités &rarr;</a>
-                    </div>
-
-                    <div class="ed-hero-meta">
-                        <div class="ed-hero-meta-item">
-                            <strong>1959</strong>
-                            <span>Fondation EMI</span>
-                        </div>
-                        <div class="ed-hero-meta-item">
-                            <strong>12e</strong>
-                            <span>Édition JGC</span>
-                        </div>
-                        <div class="ed-hero-meta-item">
-                            <strong>1er</strong>
-                            <span>Prix Inter-Écoles</span>
-                        </div>
-                    </div>
+            <div class="ed-hero-video-inner">
+                <h1 class="ed-hero-video-title">Club EMI<br>Génie Civil</h1>
+                <p class="ed-hero-video-lead">
+                    École Mohammadia d'Ingénieurs, Rabat — Formation, ouvrages d'art et projets terrain.
+                </p>
+                <div class="ed-hero-actions">
+                    <a href="#jgc" class="ed-btn-primary">12ème Édition JGC</a>
+                    <a href="activites.html" class="ed-link-underline ed-link-underline--light">Explorer nos activités &rarr;</a>
                 </div>
 
-                <figure class="ed-hero-visual">
-                    <div class="ed-photo-frame">
-                        <img src="assets/images/competition-1.jpg" alt="Équipe du Club EMI Génie Civil présentant sa maquette structurelle et son trophée national">
+                <div class="ed-hero-meta-bar">
+                    <div>
+                        <strong>1959</strong>
+                        <span>Fondation EMI</span>
                     </div>
-                    <figcaption class="ed-photo-caption">
-                        <span>FIG. 01 — MAQUETTE &amp; PRIX NATIONAL, EMI RABAT</span>
-                        <span>34.0005° N, 6.8535° W</span>
-                    </figcaption>
-                </figure>
+                    <div>
+                        <strong>12e</strong>
+                        <span>Édition JGC</span>
+                    </div>
+                    <div>
+                        <strong>1er</strong>
+                        <span>Prix Inter-Écoles</span>
+                    </div>
+                </div>
             </div>
-
-            <!-- RUBRIQUES FLOTTANTES : "EN CE MOMENT AU CLUB" -->
-            <aside class="ed-now-wrapper" aria-label="En ce moment au club">
-                <div class="ed-now-header">
-                    <span class="mono-label">En ce moment au club</span>
-                </div>
-                <div class="ed-now-grid">
-                    <a href="#jgc" class="ed-now-card is-featured">
-                        <span class="ed-now-tag">
-                            <span class="ed-pulse-dot" aria-hidden="true"></span>
-                            En préparation
-                        </span>
-                        <h3>12ème Édition JGC — 23 Janvier 2027</h3>
-                        <p>Thème : « Concevoir les stades de demain »</p>
-                        <span class="ed-now-arrow">Voir l'événement &rarr;</span>
-                    </a>
-
-                    <a href="activites.html#workshop-autocad" class="ed-now-card">
-                        <span class="ed-now-tag">Récent</span>
-                        <h3>Workshop AutoCAD</h3>
-                        <p>Formation pratique destinée aux élèves-ingénieurs de 1ère année.</p>
-                        <span class="ed-now-arrow">Lire le retour &rarr;</span>
-                    </a>
-
-                    <a href="activites.html" class="ed-now-card">
-                        <span class="ed-now-tag">Activités</span>
-                        <h3>Visites de chantiers &amp; Projets BIM</h3>
-                        <p>Immersion terrain et modélisation structurelle.</p>
-                        <span class="ed-now-arrow">Explorer &rarr;</span>
-                    </a>
-                </div>
-            </aside>
         </div>
     </header>
 
-    <!-- RÉALISATIONS & IMPACT (GRILLE ÉDITORIALE ASYMÉTRIQUE) -->
+    <!-- EN CE MOMENT AU CLUB (section dédiée juste en dessous, zéro chevauchement) -->
+    <section class="ed-now-section" aria-label="En ce moment au club">
+        <div class="ed-container">
+            <div class="ed-now-header">
+                <span class="mono-label">En ce moment au club</span>
+            </div>
+            <div class="ed-now-grid">
+                <a href="#jgc" class="ed-now-card is-featured">
+                    <span class="ed-now-tag">
+                        <span class="ed-pulse-dot" aria-hidden="true"></span>
+                        En préparation
+                    </span>
+                    <h3>12ème Édition JGC — 23 Janvier 2027</h3>
+                    <p>Thème : « Concevoir les stades de demain »</p>
+                    <span class="ed-now-arrow">Voir l'événement &rarr;</span>
+                </a>
+
+                <a href="activites.html#workshop-autocad" class="ed-now-card">
+                    <span class="ed-now-tag">Récent</span>
+                    <h3>Workshop AutoCAD</h3>
+                    <p>Formation pratique destinée aux élèves-ingénieurs de 1ère année.</p>
+                    <span class="ed-now-arrow">Lire le retour &rarr;</span>
+                </a>
+
+                <a href="activites.html" class="ed-now-card">
+                    <span class="ed-now-tag">Activités</span>
+                    <h3>Visites de chantiers &amp; Projets BIM</h3>
+                    <p>Immersion terrain et modélisation structurelle.</p>
+                    <span class="ed-now-arrow">Explorer &rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- RÉALISATIONS & IMPACT -->
     <section id="fiertes" class="ed-section">
         <div class="ed-container">
             <div class="ed-section-head">
@@ -149,7 +144,7 @@
                         <div>
                             <span class="mono-label">Formation · Déc. 2026</span>
                             <h3>Workshop AutoCAD &amp; Certificats</h3>
-                            <p>Session pratique de DAO animée par nos formateurs avec remise de certificats de reconnaissance.</p>
+                            <p>Session pratique de DAO animée par nos 6 formateurs avec remise de certificats de reconnaissance.</p>
                         </div>
                     </a>
                 </div>
@@ -228,25 +223,25 @@
         </div>
     </section>
 
-    <!-- RECRUTEMENT -->
+    <!-- RECRUTEMENT (STATUT FERMÉ) -->
     <section id="recrutement" class="ed-section bg-stone">
         <div class="ed-container">
             <div class="ed-recruit-grid">
                 <div>
-                    <span class="mono-label mono-accent">04 — Recrutement · Session 2026</span>
-                    <h2 class="ed-section-title">Rejoindre le Club EMI Génie Civil</h2>
+                    <span class="ed-closed-badge"><span class="ed-closed-dot" aria-hidden="true"></span>Recrutement fermé</span>
+                    <h2 class="ed-section-title">Campagne de recrutement clôturée</h2>
                 </div>
-                <div class="ed-recruit-copy">
-                    <p>
-                        Passionné par la conception de structures, les ouvrages d'art et la gestion de projet ? Développez vos compétences techniques et votre leadership au sein d'une équipe engagée.
+                <div>
+                    <p style="color: var(--navy-soft); margin-bottom: 24px;">
+                        Les candidatures pour ce mandat sont actuellement fermées. Suivez nos réseaux officiels pour être informé de l'ouverture de la prochaine campagne.
                     </p>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdDAiFeXkHKXEG2_kD0ohz4JoqBTavvWoqa4Oe23pOXid1NIQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="ed-btn-primary">Déposer ma candidature</a>
+                    <a href="recrutement.html" class="ed-link-underline">En savoir plus &rarr;</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- PIED DE PAGE BLEU NUIT PROFOND (#121C2D) -->
+    <!-- PIED DE PAGE BLEU NUIT (#121C2D) -->
     <footer id="contact" class="ed-footer">
         <div class="ed-container">
             <div class="ed-footer-grid">
@@ -256,7 +251,7 @@
                     <p class="ed-footer-lead">
                         Associez votre entreprise à la formation des ingénieurs civils de l'École Mohammadia d'Ingénieurs et rencontrez vos futurs talents lors de nos événements majeurs.
                     </p>
-                    <a href="mailto:emicivilclub@gmail.com?subject=Demande%20de%20Dossier%20de%20Sponsoring%20-%20Club%20EMI%20GC" class="ed-btn-primary">Demander le dossier sponsoring</a>
+                    <a href="sponsoring.html" class="ed-btn-primary">Découvrir les partenariats</a>
                 </div>
 
                 <div class="ed-footer-contact">
