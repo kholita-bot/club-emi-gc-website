@@ -411,19 +411,20 @@ a {
 .ed-now-wrapper {
     position: relative;
     z-index: 5;
-    margin-top: -120px;
+    margin-top: 56px;
+    padding-top: 32px;
+    border-top: 1px solid var(--hairline);
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
+    align-items: stretch;
 }
 
 .ed-now-header {
     width: 100%;
-    max-width: 820px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 12px;
+    margin-bottom: 18px;
 }
 
 .ed-now-header .mono-label {
@@ -432,10 +433,9 @@ a {
 
 .ed-now-grid {
     width: 100%;
-    max-width: 820px;
     display: grid;
-    grid-template-columns: 1.35fr 1fr 1fr;
-    gap: 16px;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    gap: 20px;
 }
 
 .ed-now-card {
@@ -892,12 +892,10 @@ a {
 @media screen and (max-width: 1024px) {
     .ed-now-wrapper {
         margin-top: 40px;
-        align-items: flex-start;
     }
 
-    .ed-now-header,
     .ed-now-grid {
-        max-width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .ed-asymmetric-grid,
@@ -1001,7 +999,7 @@ a {
 
 /* En-tête éditorial des pages internes */
 .ed-page-header {
-    padding: calc(var(--nav-h) + 56px) 0 64px;
+    padding: calc(var(--nav-h) + 64px) 0 64px;
     background: var(--bg-mineral);
     border-bottom: 1px solid var(--hairline);
 }
@@ -1076,66 +1074,41 @@ a {
     height: 100%;
     object-fit: cover;
     object-position: center 18%;
-    transition: transform 0.6s var(--ease), filter 0.35s ease;
+    transition: transform 0.5s var(--ease);
 }
 
-.ed-portrait a {
-    display: block;
-    width: 100%;
-    height: 100%;
-    position: relative;
-}
-
-.ed-portrait a::before {
-    content: "in";
-    position: absolute;
-    bottom: 12px;
-    right: 12px;
-    width: 32px;
-    height: 32px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--bg-white);
-    border: 1px solid var(--hairline-strong);
-    color: var(--navy);
-    font-family: var(--font-sans);
-    font-weight: 600;
-    font-size: 13px;
-    z-index: 2;
-    transition: opacity 0.25s ease;
-    pointer-events: none;
-}
-
-.ed-portrait a::after {
-    content: "LINKEDIN →";
-    position: absolute;
-    bottom: 12px;
-    right: 12px;
-    padding: 7px 14px;
-    background: var(--navy);
-    color: var(--bg-mineral);
-    font-family: var(--font-mono);
-    font-size: 10.5px;
-    letter-spacing: 0.1em;
-    opacity: 0;
-    transform: translateY(4px);
-    transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
-    z-index: 3;
-    pointer-events: none;
-}
-
-.ed-portrait a:hover img {
+.ed-portrait:hover img {
     transform: scale(1.03);
 }
 
-.ed-portrait a:hover::before {
-    opacity: 0;
+.ed-linkedin-badge {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0A66C2;
+    color: #FFFFFF;
+    border-radius: 4px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(10, 102, 194, 0.30);
+    transition: transform 0.25s var(--ease), background-color 0.25s ease, box-shadow 0.25s ease;
+    z-index: 3;
 }
 
-.ed-portrait a:hover::after {
-    opacity: 1;
-    transform: translateY(0);
+.ed-linkedin-badge svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
+.ed-linkedin-badge:hover {
+    background: #004182;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(10, 102, 194, 0.42);
 }
 
 .ed-member-role {
@@ -1443,7 +1416,7 @@ a {
 
 @media screen and (max-width: 768px) {
     .ed-page-header {
-        padding: calc(var(--nav-h) + 32px) 0 44px;
+        padding: calc(var(--nav-h) + 48px) 0 44px;
     }
 
     .ed-roster-grid,
