@@ -396,7 +396,7 @@ a {
     align-items: center;
     padding: calc(var(--nav-h) + 40px) 0 80px;
     overflow: hidden;
-    background: var(--navy);
+    background-color: var(--navy);
 }
 
 .ed-hero-video-bg {
@@ -406,22 +406,17 @@ a {
     height: 100%;
     object-fit: cover;
     z-index: 0;
-    opacity: 0;
-    filter: brightness(0.86) saturate(0.92);
-    transition: opacity 0.85s var(--ease);
-}
-
-.ed-hero-video-bg.is-ready {
     opacity: 1;
+    display: block;
+    visibility: visible;
+    filter: brightness(0.92) saturate(0.95);
 }
 
 .ed-hero-video-overlay {
     position: absolute;
     inset: 0;
     z-index: 1;
-    background:
-        linear-gradient(108deg, rgba(18, 28, 45, 0.86) 0%, rgba(18, 28, 45, 0.62) 52%, rgba(18, 28, 45, 0.42) 100%),
-        linear-gradient(to top, rgba(18, 28, 45, 0.55) 0%, transparent 35%);
+    background: rgba(18, 28, 45, 0.55);
 }
 
 .ed-hero-video-inner {
