@@ -38,6 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const closeMenu = () => {
                 toggle.classList.remove('open');
                 navLinks.classList.remove('open');
+                navbar.classList.remove('menu-open');
                 toggle.setAttribute('aria-expanded', 'false');
                 document.body.style.overflow = '';
             };
@@ -45,6 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
             toggle.addEventListener('click', () => {
                 const isOpen = navLinks.classList.toggle('open');
                 toggle.classList.toggle('open', isOpen);
+                navbar.classList.toggle('menu-open', isOpen);
                 toggle.setAttribute('aria-expanded', String(isOpen));
                 document.body.style.overflow = isOpen ? 'hidden' : '';
             });
