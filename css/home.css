@@ -182,13 +182,22 @@ a {
     transition: height 0.35s var(--ease), background-color 0.35s var(--ease), border-color 0.35s var(--ease), box-shadow 0.35s var(--ease);
 }
 
-/* Effet doré lumineux sur les bords des grandes photos au survol */
+/* Effet doré scintillant sur les bords + zoom fluide des grandes photos au survol */
 .ed-feature-img,
 .ed-atelier-img,
 .ed-group-frame,
 .ed-jgc-media figure,
 .carousel-container {
+    overflow: hidden;
     transition: border-color 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+
+.ed-feature-img img,
+.ed-atelier-img img,
+.ed-group-frame img,
+.ed-jgc-media figure img,
+.carousel-container .carousel-slide img {
+    transition: transform 0.6s var(--ease);
 }
 
 .ed-feature-story:hover .ed-feature-img,
@@ -197,7 +206,26 @@ a {
 .ed-jgc-media figure:hover,
 .carousel-container:hover {
     border-color: #D4AF37;
-    box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.55), 0 0 28px rgba(212, 175, 55, 0.32), 0 16px 40px rgba(18, 28, 45, 0.14);
+    animation: goldBorderShimmer 2.2s ease-in-out infinite;
+}
+
+.ed-feature-story:hover .ed-feature-img img,
+.ed-atelier-img:hover img,
+.ed-group-frame:hover img,
+.ed-jgc-media figure:hover img,
+.carousel-container:hover .carousel-slide.active img {
+    transform: scale(1.04);
+}
+
+@keyframes goldBorderShimmer {
+    0%, 100% {
+        border-color: #B8924A;
+        box-shadow: 0 0 0 1px rgba(184, 146, 74, 0.45), 0 0 18px rgba(212, 175, 55, 0.22), 0 14px 34px rgba(18, 28, 45, 0.12);
+    }
+    50% {
+        border-color: #E8CA74;
+        box-shadow: 0 0 0 1px rgba(232, 202, 116, 0.85), 0 0 34px rgba(212, 175, 55, 0.50), 0 18px 42px rgba(18, 28, 45, 0.16);
+    }
 }
 
 .ed-navbar.scrolled {
@@ -378,7 +406,13 @@ a {
     height: 100%;
     object-fit: cover;
     z-index: 0;
+    opacity: 0;
     filter: brightness(0.86) saturate(0.92);
+    transition: opacity 0.85s var(--ease);
+}
+
+.ed-hero-video-bg.is-ready {
+    opacity: 1;
 }
 
 .ed-hero-video-overlay {

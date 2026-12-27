@@ -85,7 +85,19 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 5. LECTURE INTELLIGENTE DES VIDÉOS DE FOND (performance mobile)
+    // 5. APPARITION FLUIDE DE LA VIDÉO HERO (sans flash d'image fixe)
+    const heroVideo = document.getElementById('heroVideo');
+    if (heroVideo) {
+        const showHeroVideo = () => heroVideo.classList.add('is-ready');
+        if (heroVideo.readyState >= 2) {
+            showHeroVideo();
+        } else {
+            heroVideo.addEventListener('loadeddata', showHeroVideo, { once: true });
+            heroVideo.addEventListener('canplay', showHeroVideo, { once: true });
+        }
+    }
+
+    // 5b. LECTURE INTELLIGENTE DES VIDÉOS DE FOND (performance mobile)
     const bgVideos = document.querySelectorAll('video.bg-video-element, video.bg-video');
     if (bgVideos.length > 0 && 'IntersectionObserver' in window) {
         if (prefersReducedMotion) {
