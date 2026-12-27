@@ -12,117 +12,132 @@
     <link rel="icon" type="image/png" href="assets/images/club_emi_genie_civil-removebg-preview.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="home-editorial">
 
-    <!-- BARRE DE NAVIGATION -->
-    <nav class="royal-navbar" id="navbar">
-        <div class="logo-container">
-            <a href="index.html">
-                <img src="assets/images/club_emi_genie_civil-removebg-preview.png" alt="Logo Club EMI Génie Civil" class="logo-img">
-            </a>
-        </div>
+    <!-- NAVIGATION -->
+    <nav class="ed-navbar" id="navbar">
+        <a href="index.html" class="ed-logo" aria-label="Club EMI Génie Civil - Accueil">
+            <img src="assets/images/club_emi_genie_civil-removebg-preview.png" alt="Logo Club EMI Génie Civil">
+        </a>
         <ul class="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="bureau.html">Le Bureau</a></li>
             <li><a href="activites.html">Activités</a></li>
             <li><a href="ressources.html" class="active">Ressources</a></li>
             <li><a href="galerie.html">Galerie</a></li>
-            <li><a href="index.html#recrutement" class="nav-highlight">Recrutement</a></li>
-            <li><a href="index.html#contact" class="btn-sponsoring">Sponsoring</a></li>
+            <li><a href="index.html#recrutement">Recrutement</a></li>
+            <li><a href="index.html#contact" class="ed-nav-cta">Sponsoring</a></li>
         </ul>
     </nav>
 
-    <!-- EN-TÊTE INTERNE -->
-    <header class="page-header-royal">
-        <div class="header-content">
-            <span class="system-code">Archives Académiques</span>
-            <h1 class="main-title lightning-text">Base de<br>Données</h1>
-            <p class="tagline">Annales. Formulaires. Supports Techniques.</p>
+    <!-- EN-TÊTE -->
+    <header class="ed-page-header">
+        <div class="ed-container">
+            <div class="ed-page-header-grid">
+                <h1 class="ed-page-title">Ressources<br>académiques</h1>
+                <p class="ed-page-lead">
+                    Annales, formulaires et supports techniques préparés pour accompagner les élèves-ingénieurs du département Génie Civil.
+                </p>
+            </div>
         </div>
     </header>
 
-    <!-- REGISTRE DES DOCUMENTS -->
-    <section class="section-royal">
-        <div class="section-inner">
-            <div class="section-header">
-                <span class="system-code">Répertoire des Fichiers</span>
-                <h2 class="section-title">DOCUMENTS PÉDAGOGIQUES</h2>
+    <!-- RÉPERTOIRE -->
+    <section class="ed-section">
+        <div class="ed-container">
+            <div class="ed-section-head">
+                <div>
+                    <span class="mono-label mono-accent">Répertoire pédagogique</span>
+                    <h2 class="ed-section-title">Documents &amp; supports</h2>
+                </div>
+                <span class="mono-label">Mise en ligne progressive</span>
             </div>
 
-            <div class="database-container">
-                <div class="db-folder">
-                    <h3 class="gold-text"><span class="system-code">01</span> Cycle Ingénieur — 1ère Année</h3>
-
-                    <div class="db-file-row">
-                        <div class="db-file-info">
-                            <span class="system-code">RDM-01</span>
-                            <h4>Résistance des Matériaux — Cours et Séries de TD</h4>
-                        </div>
-                        <span class="btn-royal btn-download btn-disabled">Bientôt disponible</span>
-                    </div>
-
-                    <div class="db-file-row">
-                        <div class="db-file-info">
-                            <span class="system-code">MMC-02</span>
-                            <h4>Mécanique des Milieux Continus — Annales 2020-2025</h4>
-                        </div>
-                        <span class="btn-royal btn-download btn-disabled">Bientôt disponible</span>
-                    </div>
+            <div class="ed-db-group">
+                <div class="ed-db-heading">
+                    <span class="mono-label mono-accent">01</span>
+                    <h3>Cycle Ingénieur — 1ère Année</h3>
                 </div>
 
-                <div class="db-folder">
-                    <h3 class="gold-text"><span class="system-code">02</span> Cycle Ingénieur — 2ème Année</h3>
-
-                    <div class="db-file-row">
-                        <div class="db-file-info">
-                            <span class="system-code">BAEL-01</span>
-                            <h4>Béton Armé aux États Limites — Formulaire Officiel</h4>
-                        </div>
-                        <span class="btn-royal btn-download btn-disabled">Bientôt disponible</span>
+                <div class="ed-db-row">
+                    <div class="ed-db-info">
+                        <span class="mono-label">RDM-01</span>
+                        <h4>Résistance des Matériaux — Cours et Séries de TD</h4>
                     </div>
+                    <span class="ed-status-pill">Bientôt disponible</span>
+                </div>
 
-                    <div class="db-file-row">
-                        <div class="db-file-info">
-                            <span class="system-code">CM-02</span>
-                            <h4>Calcul des Charpentes Métalliques — Exercices Pratiques</h4>
-                        </div>
-                        <span class="btn-royal btn-download btn-disabled">Bientôt disponible</span>
+                <div class="ed-db-row">
+                    <div class="ed-db-info">
+                        <span class="mono-label">MMC-02</span>
+                        <h4>Mécanique des Milieux Continus — Annales 2020-2025</h4>
                     </div>
+                    <span class="ed-status-pill">Bientôt disponible</span>
+                </div>
+            </div>
+
+            <div class="ed-db-group">
+                <div class="ed-db-heading">
+                    <span class="mono-label mono-accent">02</span>
+                    <h3>Cycle Ingénieur — 2ème Année</h3>
+                </div>
+
+                <div class="ed-db-row">
+                    <div class="ed-db-info">
+                        <span class="mono-label">BAEL-01</span>
+                        <h4>Béton Armé aux États Limites — Formulaire Officiel</h4>
+                    </div>
+                    <span class="ed-status-pill">Bientôt disponible</span>
+                </div>
+
+                <div class="ed-db-row">
+                    <div class="ed-db-info">
+                        <span class="mono-label">CM-02</span>
+                        <h4>Calcul des Charpentes Métalliques — Exercices Pratiques</h4>
+                    </div>
+                    <span class="ed-status-pill">Bientôt disponible</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER : SPONSORING & CONTACT -->
-    <footer id="contact" class="footer-royal">
-        <div class="footer-grid">
-            <div class="sponsoring-box">
-                <h3 class="lightning-text">Devenir Sponsor</h3>
-                <p>Associez votre entreprise à l'excellence de l'ingénierie marocaine. Rencontrez vos futurs talents lors de nos événements majeurs.</p>
-                <a href="mailto:emicivilclub@gmail.com?subject=Demande%20de%20Dossier%20de%20Sponsoring%20-%20Club%20EMI%20GC" class="btn-royal">Demander le Dossier Sponsoring</a>
-            </div>
+    <!-- PIED DE PAGE -->
+    <footer id="contact" class="ed-footer">
+        <div class="ed-container">
+            <div class="ed-footer-grid">
+                <div>
+                    <span class="mono-label">Partenariats</span>
+                    <h2>Devenir Sponsor</h2>
+                    <p class="ed-footer-lead">
+                        Associez votre entreprise à la formation des ingénieurs civils de l'École Mohammadia d'Ingénieurs et rencontrez vos futurs talents lors de nos événements majeurs.
+                    </p>
+                    <a href="mailto:emicivilclub@gmail.com?subject=Demande%20de%20Dossier%20de%20Sponsoring%20-%20Club%20EMI%20GC" class="ed-btn-primary">Demander le dossier sponsoring</a>
+                </div>
 
-            <div class="contact-info">
-                <h3>Contact</h3>
-                <ul>
-                    <li>École Mohammadia d'Ingénieurs</li>
-                    <li>Avenue Ibn Sina, Agdal, Rabat</li>
-                    <li><a href="mailto:emicivilclub@gmail.com">emicivilclub@gmail.com</a></li>
-                    <li><a href="tel:+212602157840">+212 602 15 78 40</a></li>
-                    <li><a href="tel:+212634820178">+212 634 82 01 78</a></li>
-                    <li><a href="tel:+212674313251">+212 674 31 32 51</a></li>
-                </ul>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/company/clubgeniecivilemi/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://www.instagram.com/clubemigeniecivil/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <div class="ed-footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>École Mohammadia d'Ingénieurs</li>
+                        <li>Avenue Ibn Sina, Agdal, Rabat</li>
+                        <li><a href="mailto:emicivilclub@gmail.com">emicivilclub@gmail.com</a></li>
+                        <li><a href="tel:+212602157840">+212 602 15 78 40</a></li>
+                        <li><a href="tel:+212634820178">+212 634 82 01 78</a></li>
+                        <li><a href="tel:+212674313251">+212 674 31 32 51</a></li>
+                    </ul>
+                    <div class="ed-social">
+                        <a href="https://www.linkedin.com/company/clubgeniecivilemi/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://www.instagram.com/clubemigeniecivil/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="copyright">
-            <p>&copy; 2026 CLUB EMI GÉNIE CIVIL · TOUS DROITS RÉSERVÉS.</p>
+
+            <div class="ed-copyright">
+                <span>&copy; 2026 CLUB EMI GÉNIE CIVIL</span>
+                <span>TOUS DROITS RÉSERVÉS</span>
+            </div>
         </div>
     </footer>
 

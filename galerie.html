@@ -12,47 +12,51 @@
     <link rel="icon" type="image/png" href="assets/images/club_emi_genie_civil-removebg-preview.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="home-editorial">
 
-    <!-- BARRE DE NAVIGATION -->
-    <nav class="royal-navbar" id="navbar">
-        <div class="logo-container">
-            <a href="index.html">
-                <img src="assets/images/club_emi_genie_civil-removebg-preview.png" alt="Logo Club EMI Génie Civil" class="logo-img">
-            </a>
-        </div>
+    <!-- NAVIGATION -->
+    <nav class="ed-navbar" id="navbar">
+        <a href="index.html" class="ed-logo" aria-label="Club EMI Génie Civil - Accueil">
+            <img src="assets/images/club_emi_genie_civil-removebg-preview.png" alt="Logo Club EMI Génie Civil">
+        </a>
         <ul class="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="bureau.html">Le Bureau</a></li>
             <li><a href="activites.html">Activités</a></li>
             <li><a href="ressources.html">Ressources</a></li>
             <li><a href="galerie.html" class="active">Galerie</a></li>
-            <li><a href="index.html#recrutement" class="nav-highlight">Recrutement</a></li>
-            <li><a href="index.html#contact" class="btn-sponsoring">Sponsoring</a></li>
+            <li><a href="index.html#recrutement">Recrutement</a></li>
+            <li><a href="index.html#contact" class="ed-nav-cta">Sponsoring</a></li>
         </ul>
     </nav>
 
-    <!-- EN-TÊTE DE LA GALERIE -->
-    <header class="page-header-royal">
-        <div class="header-content">
-            <span class="system-code">Mémoire Visuelle</span>
-            <h1 class="main-title lightning-text">Archives JGC</h1>
-            <p class="tagline">L'héritage de la Journée Génie Civil en images.</p>
+    <!-- EN-TÊTE -->
+    <header class="ed-page-header">
+        <div class="ed-container">
+            <div class="ed-page-header-grid">
+                <h1 class="ed-page-title">Archives JGC</h1>
+                <p class="ed-page-lead">
+                    Mémoire visuelle de la Journée Génie Civil : cliquez sur n'importe quelle photographie pour l'ouvrir en plein écran.
+                </p>
+            </div>
         </div>
     </header>
 
-    <!-- GALERIE 11ÈME ÉDITION -->
-    <section id="edition-11" class="section-royal">
-        <div class="section-inner">
-            <div class="section-header">
-                <span class="system-code">Archive · 2025</span>
-                <h2 class="section-title">11ÈME ÉDITION</h2>
+    <!-- 11ÈME ÉDITION -->
+    <section id="edition-11" class="ed-section">
+        <div class="ed-container">
+            <div class="ed-section-head">
+                <div>
+                    <span class="mono-label mono-accent">Archive · 2025</span>
+                    <h2 class="ed-section-title">11ème Édition</h2>
+                </div>
+                <span class="mono-label">09 photographies</span>
             </div>
 
-            <div class="carousel-container border-lightning">
+            <div class="carousel-container">
                 <div class="carousel-slide active">
                     <img src="assets/images/11-1.jpg" alt="JGC 11 Photo 1">
                 </div>
@@ -86,15 +90,18 @@
         </div>
     </section>
 
-    <!-- GALERIE 10ÈME ÉDITION -->
-    <section id="edition-10" class="section-royal dark-panel">
-        <div class="section-inner">
-            <div class="section-header">
-                <span class="system-code">Archive · 2024</span>
-                <h2 class="section-title">10ÈME ÉDITION</h2>
+    <!-- 10ÈME ÉDITION -->
+    <section id="edition-10" class="ed-section bg-stone">
+        <div class="ed-container">
+            <div class="ed-section-head">
+                <div>
+                    <span class="mono-label mono-accent">Archive · 2024</span>
+                    <h2 class="ed-section-title">10ème Édition</h2>
+                </div>
+                <span class="mono-label">17 photographies</span>
             </div>
 
-            <div class="carousel-container border-lightning">
+            <div class="carousel-container">
                 <div class="carousel-slide active">
                     <img src="assets/images/10-1.jpg" alt="JGC 10 Photo 1" loading="lazy" decoding="async">
                 </div>
@@ -152,33 +159,40 @@
         </div>
     </section>
 
-    <!-- FOOTER : SPONSORING & CONTACT -->
-    <footer id="contact" class="footer-royal">
-        <div class="footer-grid">
-            <div class="sponsoring-box">
-                <h3 class="lightning-text">Devenir Sponsor</h3>
-                <p>Associez votre entreprise à l'excellence de l'ingénierie marocaine. Rencontrez vos futurs talents lors de nos événements majeurs.</p>
-                <a href="mailto:emicivilclub@gmail.com?subject=Demande%20de%20Dossier%20de%20Sponsoring%20-%20Club%20EMI%20GC" class="btn-royal">Demander le Dossier Sponsoring</a>
-            </div>
+    <!-- PIED DE PAGE -->
+    <footer id="contact" class="ed-footer">
+        <div class="ed-container">
+            <div class="ed-footer-grid">
+                <div>
+                    <span class="mono-label">Partenariats</span>
+                    <h2>Devenir Sponsor</h2>
+                    <p class="ed-footer-lead">
+                        Associez votre entreprise à la formation des ingénieurs civils de l'École Mohammadia d'Ingénieurs et rencontrez vos futurs talents lors de nos événements majeurs.
+                    </p>
+                    <a href="mailto:emicivilclub@gmail.com?subject=Demande%20de%20Dossier%20de%20Sponsoring%20-%20Club%20EMI%20GC" class="ed-btn-primary">Demander le dossier sponsoring</a>
+                </div>
 
-            <div class="contact-info">
-                <h3>Contact</h3>
-                <ul>
-                    <li>École Mohammadia d'Ingénieurs</li>
-                    <li>Avenue Ibn Sina, Agdal, Rabat</li>
-                    <li><a href="mailto:emicivilclub@gmail.com">emicivilclub@gmail.com</a></li>
-                    <li><a href="tel:+212602157840">+212 602 15 78 40</a></li>
-                    <li><a href="tel:+212634820178">+212 634 82 01 78</a></li>
-                    <li><a href="tel:+212674313251">+212 674 31 32 51</a></li>
-                </ul>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/company/clubgeniecivilemi/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://www.instagram.com/clubemigeniecivil/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <div class="ed-footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>École Mohammadia d'Ingénieurs</li>
+                        <li>Avenue Ibn Sina, Agdal, Rabat</li>
+                        <li><a href="mailto:emicivilclub@gmail.com">emicivilclub@gmail.com</a></li>
+                        <li><a href="tel:+212602157840">+212 602 15 78 40</a></li>
+                        <li><a href="tel:+212634820178">+212 634 82 01 78</a></li>
+                        <li><a href="tel:+212674313251">+212 674 31 32 51</a></li>
+                    </ul>
+                    <div class="ed-social">
+                        <a href="https://www.linkedin.com/company/clubgeniecivilemi/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://www.instagram.com/clubemigeniecivil/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="copyright">
-            <p>&copy; 2026 CLUB EMI GÉNIE CIVIL · TOUS DROITS RÉSERVÉS.</p>
+
+            <div class="ed-copyright">
+                <span>&copy; 2026 CLUB EMI GÉNIE CIVIL</span>
+                <span>TOUS DROITS RÉSERVÉS</span>
+            </div>
         </div>
     </footer>
 

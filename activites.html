@@ -12,74 +12,76 @@
     <link rel="icon" type="image/png" href="assets/images/club_emi_genie_civil-removebg-preview.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="home-editorial">
 
-    <!-- BARRE DE NAVIGATION -->
-    <nav class="royal-navbar" id="navbar">
-        <div class="logo-container">
-            <a href="index.html">
-                <img src="assets/images/club_emi_genie_civil-removebg-preview.png" alt="Logo Club EMI Génie Civil" class="logo-img">
-            </a>
-        </div>
+    <!-- NAVIGATION -->
+    <nav class="ed-navbar" id="navbar">
+        <a href="index.html" class="ed-logo" aria-label="Club EMI Génie Civil - Accueil">
+            <img src="assets/images/club_emi_genie_civil-removebg-preview.png" alt="Logo Club EMI Génie Civil">
+        </a>
         <ul class="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="bureau.html">Le Bureau</a></li>
             <li><a href="activites.html" class="active">Activités</a></li>
             <li><a href="ressources.html">Ressources</a></li>
             <li><a href="galerie.html">Galerie</a></li>
-            <li><a href="index.html#recrutement" class="nav-highlight">Recrutement</a></li>
-            <li><a href="index.html#contact" class="btn-sponsoring">Sponsoring</a></li>
+            <li><a href="index.html#recrutement">Recrutement</a></li>
+            <li><a href="index.html#contact" class="ed-nav-cta">Sponsoring</a></li>
         </ul>
     </nav>
 
-    <!-- EN-TÊTE INTERNE -->
-    <header class="page-header-royal">
-        <div class="header-content">
-            <span class="system-code">Portfolio des Opérations</span>
-            <h1 class="main-title lightning-text">L'Ingénierie<br>en Action</h1>
-            <p class="tagline">Conception. Exécution. Réalisation.</p>
+    <!-- EN-TÊTE -->
+    <header class="ed-page-header">
+        <div class="ed-container">
+            <div class="ed-page-header-grid">
+                <h1 class="ed-page-title">L'ingénierie<br>en action</h1>
+                <p class="ed-page-lead">
+                    Conception, exécution et projets terrain : retour sur nos formations techniques, compétitions nationales et initiatives solidaires.
+                </p>
+            </div>
         </div>
     </header>
 
-    <!-- ÉVÉNEMENT À LA UNE : WORKSHOP AUTOCAD -->
-    <section id="workshop-autocad" class="section-royal dark-panel">
-        <div class="section-inner">
-            <div class="section-header">
-                <span class="system-code">À la Une · 17 Décembre 2026</span>
-                <h2 class="section-title">WORKSHOP AUTOCAD</h2>
+    <!-- WORKSHOP AUTOCAD -->
+    <section id="workshop-autocad" class="ed-section bg-stone">
+        <div class="ed-container">
+            <div class="ed-section-head">
+                <div>
+                    <span class="mono-label mono-accent">01 — Récent · 17 Décembre 2026</span>
+                    <h2 class="ed-section-title">Workshop AutoCAD</h2>
+                </div>
+                <span class="mono-label">Formation 1ère année</span>
             </div>
 
-            <div class="grid-2-cols align-center">
-                <div class="media-space border-lightning">
-                    <div class="carousel-container card-carousel">
-                        <div class="carousel-slide active">
-                            <img src="assets/images/autockad111.jpeg" alt="Formation AutoCAD - Photo de groupe et remise des certificats">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="assets/images/autockade1.jpeg" alt="Formateurs AutoCAD - LAÂJIL Abdessalam et LAAROUSSI Nassim" loading="lazy" decoding="async">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="assets/images/autockade11.jpeg" alt="Remise des certificats de reconnaissance AutoCAD" loading="lazy" decoding="async">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="assets/images/autockade0.jpeg" alt="Remerciements du Club EMI Génie Civil pour la formation AutoCAD" loading="lazy" decoding="async">
-                        </div>
-                        <button class="carousel-btn prev" type="button">&#10094;</button>
-                        <button class="carousel-btn next" type="button">&#10095;</button>
+            <div class="ed-workshop-grid">
+                <div class="carousel-container card-carousel">
+                    <div class="carousel-slide active">
+                        <img src="assets/images/autockad111.jpeg" alt="Formation AutoCAD - Photo de groupe et remise des certificats">
                     </div>
+                    <div class="carousel-slide">
+                        <img src="assets/images/autockade1.jpeg" alt="Formateurs AutoCAD - LAÂJIL Abdessalam et LAAROUSSI Nassim" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/images/autockade11.jpeg" alt="Remise des certificats de reconnaissance AutoCAD" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/images/autockade0.jpeg" alt="Remerciements du Club EMI Génie Civil pour la formation AutoCAD" loading="lazy" decoding="async">
+                    </div>
+                    <button class="carousel-btn prev" type="button">&#10094;</button>
+                    <button class="carousel-btn next" type="button">&#10095;</button>
                 </div>
 
-                <div class="glass-panel">
-                    <span class="system-code">Formation Technique · DAO</span>
-                    <h3 class="gold-text" style="font-family: var(--font-display); font-size: 1.65rem; margin-bottom: 16px;">Formation &amp; Remise de Certificats</h3>
-                    <p style="margin-bottom: 18px;">
+                <div class="ed-workshop-copy">
+                    <span class="mono-label">Formation technique · DAO</span>
+                    <h3>Formation &amp; remise de certificats</h3>
+                    <p>
                         Le Club EMI Génie Civil a organisé un workshop intensif dédié à <strong>AutoCAD</strong> le 17 décembre 2026, animé par nos membres formateurs <strong>LAÂJIL Abdessalam</strong> et <strong>LAAROUSSI Nassim</strong>.
                     </p>
                     <p>
-                        Cette session pratique a permis aux participants de consolider leurs bases en dessin technique assisté par ordinateur et s'est clôturée par la remise officielle des certificats de reconnaissance.
+                        Cette session pratique destinée aux élèves-ingénieurs de 1ère année a permis de consolider les bases du dessin assisté par ordinateur et s'est clôturée par la remise officielle des certificats de reconnaissance.
                     </p>
                 </div>
             </div>
@@ -87,163 +89,151 @@
     </section>
 
     <!-- MISSIONS & PROJETS MAJEURS -->
-    <section class="section-royal">
-        <div class="section-inner">
-            <div class="section-header">
-                <span class="system-code">Archives des Déploiements</span>
-                <h2 class="section-title">MISSIONS &amp; PROJETS MAJEURS</h2>
+    <section class="ed-section">
+        <div class="ed-container">
+            <div class="ed-section-head">
+                <div>
+                    <span class="mono-label mono-accent">02 — Portfolio</span>
+                    <h2 class="ed-section-title">Missions &amp; projets majeurs</h2>
+                </div>
+                <span class="mono-label">04 dossiers</span>
             </div>
 
-            <div class="grid-2-cols">
-
-                <!-- Projet 1 : 1er Prix Inter-Écoles -->
-                <article class="card-royal">
-                    <div class="media-space border-lightning">
-                        <div class="carousel-container card-carousel">
-                            <div class="carousel-slide active">
-                                <img src="assets/images/competition-1.jpg" alt="1er Prix Inter-Écoles - Photo 1" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/competition-2.jpg" alt="1er Prix Inter-Écoles - Photo 2" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/competition-3.jpg" alt="1er Prix Inter-Écoles - Photo 3" loading="lazy" decoding="async">
-                            </div>
-                            <button class="carousel-btn prev" type="button">&#10094;</button>
-                            <button class="carousel-btn next" type="button">&#10095;</button>
+            <div class="ed-projects-grid">
+                <article class="ed-project-card">
+                    <div class="carousel-container card-carousel">
+                        <div class="carousel-slide active">
+                            <img src="assets/images/competition-1.jpg" alt="1er Prix Inter-Écoles - Photo 1" loading="lazy" decoding="async">
                         </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/competition-2.jpg" alt="1er Prix Inter-Écoles - Photo 2" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/competition-3.jpg" alt="1er Prix Inter-Écoles - Photo 3" loading="lazy" decoding="async">
+                        </div>
+                        <button class="carousel-btn prev" type="button">&#10094;</button>
+                        <button class="carousel-btn next" type="button">&#10095;</button>
                     </div>
-                    <div class="card-content">
-                        <span class="system-code">Compétition Nationale · 1er Prix</span>
-                        <h3 class="gold-text">Premier Prix d'Excellence</h3>
-                        <p>Démonstration de notre maîtrise technique lors du tournoi d'ingénierie inter-écoles. Une validation de nos méthodes de calcul structurel et de notre capacité d'innovation face aux défis complexes.</p>
-                    </div>
+                    <span class="mono-label">Compétition nationale · 1er Prix</span>
+                    <h3>Premier Prix d'Excellence</h3>
+                    <p>Démonstration de notre maîtrise technique lors du tournoi d'ingénierie inter-écoles. Validation de nos méthodes de calcul structurel et de notre capacité d'innovation face aux défis complexes.</p>
                 </article>
 
-                <!-- Projet 2 : Caravane Oujda -->
-                <article class="card-royal">
-                    <div class="media-space">
-                        <div class="carousel-container card-carousel">
-                            <div class="carousel-slide active">
-                                <img src="assets/images/caravane-1.jpg" alt="Caravane Humanitaire Oujda - Photo 1" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/caravane-2.jpg" alt="Caravane Humanitaire Oujda - Photo 2" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/caravane-3.jpg" alt="Caravane Humanitaire Oujda - Photo 3" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/caravane-4.jpg" alt="Caravane Humanitaire Oujda - Photo 4" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/caravane-5.jpg" alt="Caravane Humanitaire Oujda - Photo 5" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/caravane-6.jpg" alt="Caravane Humanitaire Oujda - Photo 6" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/caravane-7.jpg" alt="Caravane Humanitaire Oujda - Photo 7" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/caravane-8.jpg" alt="Caravane Humanitaire Oujda - Photo 8" loading="lazy" decoding="async">
-                            </div>
-                            <button class="carousel-btn prev" type="button">&#10094;</button>
-                            <button class="carousel-btn next" type="button">&#10095;</button>
+                <article class="ed-project-card">
+                    <div class="carousel-container card-carousel">
+                        <div class="carousel-slide active">
+                            <img src="assets/images/caravane-1.jpg" alt="Caravane Humanitaire Oujda - Photo 1" loading="lazy" decoding="async">
                         </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/caravane-2.jpg" alt="Caravane Humanitaire Oujda - Photo 2" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/caravane-3.jpg" alt="Caravane Humanitaire Oujda - Photo 3" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/caravane-4.jpg" alt="Caravane Humanitaire Oujda - Photo 4" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/caravane-5.jpg" alt="Caravane Humanitaire Oujda - Photo 5" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/caravane-6.jpg" alt="Caravane Humanitaire Oujda - Photo 6" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/caravane-7.jpg" alt="Caravane Humanitaire Oujda - Photo 7" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/caravane-8.jpg" alt="Caravane Humanitaire Oujda - Photo 8" loading="lazy" decoding="async">
+                        </div>
+                        <button class="carousel-btn prev" type="button">&#10094;</button>
+                        <button class="carousel-btn next" type="button">&#10095;</button>
                     </div>
-                    <div class="card-content">
-                        <span class="system-code">Ingénierie Solidaire · Oujda</span>
-                        <h3 class="gold-text">Caravane Humanitaire</h3>
-                        <p>Traduction de notre savoir-faire théorique en impact réel. Conception et déploiement d'infrastructures pour soutenir le développement local, prouvant l'engagement civique de nos futurs ingénieurs.</p>
-                    </div>
+                    <span class="mono-label">Ingénierie solidaire · Oujda</span>
+                    <h3>Caravane Humanitaire</h3>
+                    <p>Traduction de notre savoir-faire théorique en impact réel. Conception et déploiement d'infrastructures pour soutenir le développement local, affirmant l'engagement civique de nos futurs ingénieurs.</p>
                 </article>
 
-                <!-- Projet 3 : Cycle de Conférences -->
-                <article class="card-royal">
-                    <div class="media-space">
-                        <div class="carousel-container card-carousel">
-                            <div class="carousel-slide active">
-                                <img src="assets/images/conference-1.jpg" alt="Cycle de Conférences - Photo 1" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/conference-2.jpg" alt="Cycle de Conférences - Photo 2" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/conference-3.jpg" alt="Cycle de Conférences - Photo 3" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/conference-4.jpg" alt="Cycle de Conférences - Photo 4" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/conference-5.jpg" alt="Cycle de Conférences - Photo 5" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/conference-6.jpg" alt="Cycle de Conférences - Photo 6" loading="lazy" decoding="async">
-                            </div>
-                            <button class="carousel-btn prev" type="button">&#10094;</button>
-                            <button class="carousel-btn next" type="button">&#10095;</button>
+                <article class="ed-project-card">
+                    <div class="carousel-container card-carousel">
+                        <div class="carousel-slide active">
+                            <img src="assets/images/conference-1.jpg" alt="Cycle de Conférences - Photo 1" loading="lazy" decoding="async">
                         </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/conference-2.jpg" alt="Cycle de Conférences - Photo 2" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/conference-3.jpg" alt="Cycle de Conférences - Photo 3" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/conference-4.jpg" alt="Cycle de Conférences - Photo 4" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/conference-5.jpg" alt="Cycle de Conférences - Photo 5" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/conference-6.jpg" alt="Cycle de Conférences - Photo 6" loading="lazy" decoding="async">
+                        </div>
+                        <button class="carousel-btn prev" type="button">&#10094;</button>
+                        <button class="carousel-btn next" type="button">&#10095;</button>
                     </div>
-                    <div class="card-content">
-                        <span class="system-code">Échange &amp; Débat · Experts BTP</span>
-                        <h3 class="gold-text">Cycle de Conférences</h3>
-                        <p>Rencontres exclusives avec des leaders de l'industrie et des ingénieurs de renom. Un espace d'échange stratégique pour débattre des défis actuels du Génie Civil, de l'innovation durable et du management des grands projets.</p>
-                    </div>
+                    <span class="mono-label">Échange &amp; débat · Experts BTP</span>
+                    <h3>Cycle de Conférences</h3>
+                    <p>Rencontres avec des leaders de l'industrie et des ingénieurs de renom pour débattre des défis actuels du Génie Civil, de l'innovation durable et du management des grands projets.</p>
                 </article>
 
-                <!-- Projet 4 : Masterclass BIM & CAO -->
-                <article class="card-royal">
-                    <div class="media-space">
-                        <div class="carousel-container card-carousel">
-                            <div class="carousel-slide active">
-                                <img src="assets/images/formation-1.jpg" alt="Masterclass BIM & CAO - Photo 1" loading="lazy" decoding="async">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="assets/images/formation-2.jpg" alt="Masterclass BIM & CAO - Photo 2" loading="lazy" decoding="async">
-                            </div>
-                            <button class="carousel-btn prev" type="button">&#10094;</button>
-                            <button class="carousel-btn next" type="button">&#10095;</button>
+                <article class="ed-project-card">
+                    <div class="carousel-container card-carousel">
+                        <div class="carousel-slide active">
+                            <img src="assets/images/formation-1.jpg" alt="Masterclass BIM & CAO - Photo 1" loading="lazy" decoding="async">
                         </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/formation-2.jpg" alt="Masterclass BIM & CAO - Photo 2" loading="lazy" decoding="async">
+                        </div>
+                        <button class="carousel-btn prev" type="button">&#10094;</button>
+                        <button class="carousel-btn next" type="button">&#10095;</button>
                     </div>
-                    <div class="card-content">
-                        <span class="system-code">Module de Formation · Revit / Robot</span>
-                        <h3 class="gold-text">Masterclass BIM &amp; CAO</h3>
-                        <p>Ateliers intensifs de modélisation 3D et de calcul des structures. Maîtrise des logiciels de pointe (Building Information Modeling) pour garantir l'avant-garde technique de nos membres.</p>
-                    </div>
+                    <span class="mono-label">Module de formation · Revit / Robot</span>
+                    <h3>Masterclass BIM &amp; CAO</h3>
+                    <p>Ateliers intensifs de modélisation 3D et de calcul des structures. Maîtrise des outils BIM pour préparer nos membres aux exigences contemporaines de la conception.</p>
                 </article>
-
             </div>
         </div>
     </section>
 
-    <!-- FOOTER : SPONSORING & CONTACT -->
-    <footer id="contact" class="footer-royal">
-        <div class="footer-grid">
-            <div class="sponsoring-box">
-                <h3 class="lightning-text">Devenir Sponsor</h3>
-                <p>Associez votre entreprise à l'excellence de l'ingénierie marocaine. Rencontrez vos futurs talents lors de nos événements majeurs.</p>
-                <a href="mailto:emicivilclub@gmail.com?subject=Demande%20de%20Dossier%20de%20Sponsoring%20-%20Club%20EMI%20GC" class="btn-royal">Demander le Dossier Sponsoring</a>
-            </div>
+    <!-- PIED DE PAGE -->
+    <footer id="contact" class="ed-footer">
+        <div class="ed-container">
+            <div class="ed-footer-grid">
+                <div>
+                    <span class="mono-label">Partenariats</span>
+                    <h2>Devenir Sponsor</h2>
+                    <p class="ed-footer-lead">
+                        Associez votre entreprise à la formation des ingénieurs civils de l'École Mohammadia d'Ingénieurs et rencontrez vos futurs talents lors de nos événements majeurs.
+                    </p>
+                    <a href="mailto:emicivilclub@gmail.com?subject=Demande%20de%20Dossier%20de%20Sponsoring%20-%20Club%20EMI%20GC" class="ed-btn-primary">Demander le dossier sponsoring</a>
+                </div>
 
-            <div class="contact-info">
-                <h3>Contact</h3>
-                <ul>
-                    <li>École Mohammadia d'Ingénieurs</li>
-                    <li>Avenue Ibn Sina, Agdal, Rabat</li>
-                    <li><a href="mailto:emicivilclub@gmail.com">emicivilclub@gmail.com</a></li>
-                    <li><a href="tel:+212602157840">+212 602 15 78 40</a></li>
-                    <li><a href="tel:+212634820178">+212 634 82 01 78</a></li>
-                    <li><a href="tel:+212674313251">+212 674 31 32 51</a></li>
-                </ul>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/company/clubgeniecivilemi/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://www.instagram.com/clubemigeniecivil/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <div class="ed-footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>École Mohammadia d'Ingénieurs</li>
+                        <li>Avenue Ibn Sina, Agdal, Rabat</li>
+                        <li><a href="mailto:emicivilclub@gmail.com">emicivilclub@gmail.com</a></li>
+                        <li><a href="tel:+212602157840">+212 602 15 78 40</a></li>
+                        <li><a href="tel:+212634820178">+212 634 82 01 78</a></li>
+                        <li><a href="tel:+212674313251">+212 674 31 32 51</a></li>
+                    </ul>
+                    <div class="ed-social">
+                        <a href="https://www.linkedin.com/company/clubgeniecivilemi/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://www.instagram.com/clubemigeniecivil/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="copyright">
-            <p>&copy; 2026 CLUB EMI GÉNIE CIVIL · TOUS DROITS RÉSERVÉS.</p>
+
+            <div class="ed-copyright">
+                <span>&copy; 2026 CLUB EMI GÉNIE CIVIL</span>
+                <span>TOUS DROITS RÉSERVÉS</span>
+            </div>
         </div>
     </footer>
 
