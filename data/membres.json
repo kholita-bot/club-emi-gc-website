@@ -3,6 +3,20 @@
   "source": "assets_membres",
   "membres": [
     {
+      "nom": "AAGOUR Youssef",
+      "cellule": "Conception",
+      "annee": 2,
+      "photo": "assets_membres/Conception_Aagour Youssef (2eme annee).jpeg",
+      "linkedin": "https://ma.linkedin.com/in/youssef-aagour-400200388"
+    },
+    {
+      "nom": "ARRAB Monsef",
+      "cellule": "Conception",
+      "annee": 1,
+      "photo": "assets_membres/Conception_ARRAB MONSEF.jpeg",
+      "linkedin": "https://www.linkedin.com/in/monsef-arrab-0248b4436"
+    },
+    {
       "nom": "DIALLO Mamadou Aliou",
       "cellule": "Projets",
       "annee": 2,
@@ -66,11 +80,25 @@
       "linkedin": "https://www.linkedin.com/in/mohcine-gharib-2760903ab"
     },
     {
+      "nom": "LAHSINI Roukaya",
+      "cellule": "Événement",
+      "annee": 1,
+      "photo": "assets_membres/Evenement_Roukaya Lahsini.jpeg",
+      "linkedin": "https://www.linkedin.com/in/roukaya-lahsini-46230a323"
+    },
+    {
       "nom": "MADDAH Oumaima",
       "cellule": "Événement",
       "annee": 1,
       "photo": "assets_membres/Evenement_MADDAH OUMAIMA.jpeg",
       "linkedin": "https://www.linkedin.com/in/oumaima-maddah-195b09438"
+    },
+    {
+      "nom": "ELOUAFY Abderrahmane",
+      "cellule": "Formation",
+      "annee": 1,
+      "photo": "assets_membres/Formation_Abderrahmane elouafy.jpeg",
+      "linkedin": "https://www.linkedin.com/in/abderrahmane-elouafy-902875319/"
     },
     {
       "nom": "LHAMIDE El Mehdi",
