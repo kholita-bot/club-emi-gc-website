@@ -1043,11 +1043,76 @@ a {
 
 .ed-portrait {
     position: relative;
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 4 / 5;
     overflow: hidden;
     border: 1px solid var(--hairline);
     background: var(--bg-stone);
     margin-bottom: 18px;
+}
+
+/* Barre de filtres rapide sur membres.html */
+.ed-filter-bar {
+    padding: 28px 0;
+    background: var(--bg-stone);
+    background-image: var(--fiber-texture);
+    border-bottom: 1px solid var(--hairline);
+}
+
+.ed-filter-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ed-filter-btn {
+    padding: 9px 18px;
+    background: var(--bg-white);
+    border: 1px solid var(--hairline-strong);
+    color: var(--navy-soft);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.ed-filter-btn:hover {
+    border-color: var(--bronze);
+    color: var(--navy);
+}
+
+.ed-filter-btn.active {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--bg-mineral);
+}
+
+/* Bandeau lien sobre vers membres.html en bas de bureau.html */
+.ed-bureau-cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 36px 40px;
+    background: var(--bg-white);
+    border: 1px solid var(--hairline);
+    border-left: 3px solid var(--bronze);
+}
+
+.ed-bureau-cta h3 {
+    font-family: var(--font-serif);
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 6px;
+}
+
+.ed-bureau-cta p {
+    font-size: 14.5px;
+    color: var(--navy-soft);
 }
 
 .ed-portrait img {

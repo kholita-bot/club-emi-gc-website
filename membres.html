@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Membres | Club EMI Génie Civil</title>
-    <meta name="description" content="Découvrez l'ensemble des membres du Club EMI Génie Civil organisés par pôles et cellules — mandat 2026.">
+    <meta name="description" content="Découvrez les 20 membres du Club EMI Génie Civil organisés par pôles et cellules — mandat 2026.">
     <meta property="og:title" content="Nos Membres — Club EMI Génie Civil">
     <meta property="og:description" content="Les élèves-ingénieurs engagés au sein des pôles Projets, Événement, Formation, Médias et Sponsoring.">
     <meta property="og:type" content="website">
@@ -40,14 +40,291 @@
             <div class="ed-page-header-grid">
                 <h1 class="ed-page-title">Nos membres</h1>
                 <p class="ed-page-lead">
-                    Mandat 2026 — <span id="membres-total-count">19 membres</span> engagés au sein des différentes cellules du Club EMI Génie Civil.
+                    Mandat 2026 — 20 membres engagés au sein des différentes cellules du Club EMI Génie Civil.
                 </p>
             </div>
         </div>
     </header>
 
-    <!-- SECTIONS REGROUPÉES PAR PÔLE / CELLULE (alimentées par data/membres.json) -->
-    <main id="membres-par-pole"></main>
+    <!-- FILTRES / ACCÈS RAPIDE PAR PÔLE -->
+    <div class="ed-filter-bar" aria-label="Filtrer par pôle">
+        <div class="ed-container">
+            <div class="ed-filter-list">
+                <button type="button" class="ed-filter-btn active" data-filter="all">Tous les pôles (20)</button>
+                <button type="button" class="ed-filter-btn" data-filter="projets">Projets (7)</button>
+                <button type="button" class="ed-filter-btn" data-filter="evenement">Événement (3)</button>
+                <button type="button" class="ed-filter-btn" data-filter="formation">Formation (2)</button>
+                <button type="button" class="ed-filter-btn" data-filter="medias">Médias (3)</button>
+                <button type="button" class="ed-filter-btn" data-filter="sponsoring">Sponsoring (5)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTIONS REGROUPÉES PAR PÔLE (HTML STATIQUE GÉNÉRÉ DEPUIS data/membres.json) -->
+    <main id="membres-par-pole">
+        <section class="ed-section" data-pole="projets">
+            <div class="ed-container">
+                <div class="ed-section-head">
+                    <div>
+                        <span class="mono-label mono-accent">01 — Pôle / Cellule</span>
+                        <h2 class="ed-section-title">Cellule Projets</h2>
+                    </div>
+                    <span class="mono-label">07 membres</span>
+                </div>
+                <div class="ed-roster-grid cols-4">
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/mamadou-aliou-diallo-742943352" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de DIALLO Mamadou Aliou">
+                            <img src="assets_membres/Projet_Mamadou%20Aliou%20dialo%20(2eme%20annee).jpeg" alt="DIALLO Mamadou Aliou - Cellule Projets · 2ème année" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Projets · 2ème année</span>
+                    <h3 class="ed-member-name">DIALLO Mamadou Aliou</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/apsatou-kanouté-22a823391" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de KANOUTÉ Apsatou">
+                            <img src="assets_membres/Projet_Apsatou%20kanoute.jpeg" alt="KANOUTÉ Apsatou - Cellule Projets" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Projets</span>
+                    <h3 class="ed-member-name">KANOUTÉ Apsatou</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/yassine-en-naji-256b45421" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de EN-NAJI Yassine">
+                            <img src="assets_membres/Projet_Yassine%20En-naji.jpeg" alt="EN-NAJI Yassine - Cellule Projets" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Projets</span>
+                    <h3 class="ed-member-name">EN-NAJI Yassine</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/rayhana-filal-4003b3437" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de FILAL Rayhana">
+                            <img src="assets_membres/Projet_Rayhana%20Filal.jpeg" alt="FILAL Rayhana - Cellule Projets" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Projets</span>
+                    <h3 class="ed-member-name">FILAL Rayhana</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/yasmine-khabouch-139725327" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de KHABOUCH Yasmine">
+                            <img src="assets_membres/Projet_Yasmine%20Khabouch.jpeg" alt="KHABOUCH Yasmine - Cellule Projets" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Projets</span>
+                    <h3 class="ed-member-name">KHABOUCH Yasmine</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/hiba-oogad-911b50383" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de OOGAD Hiba">
+                            <img src="assets_membres/Projet_Hiba%20oogad.jpeg" alt="OOGAD Hiba - Cellule Projets" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Projets</span>
+                    <h3 class="ed-member-name">OOGAD Hiba</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/zineb-rhazzal-751ab8399" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de RHAZAL Zaynab">
+                            <img src="assets_membres/Projet_Zaynab%20Rhazal.jpeg" alt="RHAZAL Zaynab - Cellule Projets" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Projets</span>
+                    <h3 class="ed-member-name">RHAZAL Zaynab</h3>
+                </article>
+                </div>
+            </div>
+        </section>
+        <section class="ed-section bg-stone" data-pole="evenement">
+            <div class="ed-container">
+                <div class="ed-section-head">
+                    <div>
+                        <span class="mono-label mono-accent">02 — Pôle / Cellule</span>
+                        <h2 class="ed-section-title">Cellule Événement</h2>
+                    </div>
+                    <span class="mono-label">03 membres</span>
+                </div>
+                <div class="ed-roster-grid cols-4">
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/mohamed-el-boukili-698340426" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de EL-BOUKILI Mohamed">
+                            <img src="assets_membres/Evenement_EL-BOUKILI%20Mohamed.jpeg" alt="EL-BOUKILI Mohamed - Cellule Événement" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Événement</span>
+                    <h3 class="ed-member-name">EL-BOUKILI Mohamed</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/mohcine-gharib-2760903ab" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de GHARIB Mohcine">
+                            <img src="assets_membres/Evenement_Gharib%20mohcine.jpeg" alt="GHARIB Mohcine - Cellule Événement" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Événement</span>
+                    <h3 class="ed-member-name">GHARIB Mohcine</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/oumaima-maddah-195b09438" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de MADDAH Oumaima">
+                            <img src="assets_membres/Evenement_MADDAH%20OUMAIMA.jpeg" alt="MADDAH Oumaima - Cellule Événement" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Événement</span>
+                    <h3 class="ed-member-name">MADDAH Oumaima</h3>
+                </article>
+                </div>
+            </div>
+        </section>
+        <section class="ed-section" data-pole="formation">
+            <div class="ed-container">
+                <div class="ed-section-head">
+                    <div>
+                        <span class="mono-label mono-accent">03 — Pôle / Cellule</span>
+                        <h2 class="ed-section-title">Cellule Formation</h2>
+                    </div>
+                    <span class="mono-label">02 membres</span>
+                </div>
+                <div class="ed-roster-grid cols-4">
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://ma.linkedin.com/in/el-mehdi-lhamide-26a151430" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de LHAMIDE El Mehdi">
+                            <img src="assets_membres/Formation_EL%20MEHDI%20LHAMIDE.jpeg" alt="LHAMIDE El Mehdi - Cellule Formation" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Formation</span>
+                    <h3 class="ed-member-name">LHAMIDE El Mehdi</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/imane-laraichi-5a9377445" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de LARAICHI Imane">
+                            <img src="assets_membres/Formation_Imane%20Laraichi.jpeg" alt="LARAICHI Imane - Cellule Formation" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Formation</span>
+                    <h3 class="ed-member-name">LARAICHI Imane</h3>
+                </article>
+                </div>
+            </div>
+        </section>
+        <section class="ed-section bg-stone" data-pole="medias">
+            <div class="ed-container">
+                <div class="ed-section-head">
+                    <div>
+                        <span class="mono-label mono-accent">04 — Pôle / Cellule</span>
+                        <h2 class="ed-section-title">Cellule Médias</h2>
+                    </div>
+                    <span class="mono-label">03 membres</span>
+                </div>
+                <div class="ed-roster-grid cols-4">
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/najlae-laasikri-26332a2b5" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de LAASIKRI Najlae">
+                            <img src="assets_membres/Media_LAASIKRI%20Najlae.jpeg" alt="LAASIKRI Najlae - Cellule Médias" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Médias</span>
+                    <h3 class="ed-member-name">LAASIKRI Najlae</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/hafsa-mahjoubi-8477aa3b3" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de MAHJOUBI Hafsa">
+                            <img src="assets_membres/Media_hafsa%20mahjoubi.jpeg" alt="MAHJOUBI Hafsa - Cellule Médias" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Médias</span>
+                    <h3 class="ed-member-name">MAHJOUBI Hafsa</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/mohamed-amine-marzougui-2a421835a" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de MARZOUGUI Mohamed Amine">
+                            <img src="assets_membres/Media_MARZOUGUI%20MOHAMED%20AMINE.jpeg" alt="MARZOUGUI Mohamed Amine - Cellule Médias" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Médias</span>
+                    <h3 class="ed-member-name">MARZOUGUI Mohamed Amine</h3>
+                </article>
+                </div>
+            </div>
+        </section>
+        <section class="ed-section" data-pole="sponsoring">
+            <div class="ed-container">
+                <div class="ed-section-head">
+                    <div>
+                        <span class="mono-label mono-accent">05 — Pôle / Cellule</span>
+                        <h2 class="ed-section-title">Cellule Sponsoring</h2>
+                    </div>
+                    <span class="mono-label">05 membres</span>
+                </div>
+                <div class="ed-roster-grid cols-4">
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/zaynab-ait-benaamer" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de AIT BENAAMER Zaynab">
+                            <img src="assets_membres/Sponsoring_zaynab%20ait%20benaamer.jpeg" alt="AIT BENAAMER Zaynab - Cellule Sponsoring" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Sponsoring</span>
+                    <h3 class="ed-member-name">AIT BENAAMER Zaynab</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait ed-portrait--nolink">
+                        <img src="assets_membres/Sponsoring_benabdellah%20Taha.jpeg" alt="BENABDELLAH Taha - Cellule Sponsoring" loading="lazy" decoding="async">
+                    </div>
+                    <span class="ed-member-role">Cellule Sponsoring</span>
+                    <h3 class="ed-member-name">BENABDELLAH Taha</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/riyad-faouzi" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de FAOUZI Riyad">
+                            <img src="assets_membres/Sponsoring_Faouzi%20Riyad.jpeg" alt="FAOUZI Riyad - Cellule Sponsoring" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Sponsoring</span>
+                    <h3 class="ed-member-name">FAOUZI Riyad</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/manal-machraa-8b318330b/" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de MACHRAA Manal">
+                            <img src="assets_membres/Sponsoring_Manal%20Machraa.jpeg" alt="MACHRAA Manal - Cellule Sponsoring" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Sponsoring</span>
+                    <h3 class="ed-member-name">MACHRAA Manal</h3>
+                </article>
+                <article class="ed-member">
+                    <div class="ed-portrait">
+                        <a class="ed-portrait-link" href="https://www.linkedin.com/in/aya-sekkak-3bb908444" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de SEKKAK Aya">
+                            <img src="assets_membres/Sponsoring_Aya%20sekkak.jpeg" alt="SEKKAK Aya - Cellule Sponsoring" loading="lazy" decoding="async">
+                            <span class="ed-portrait-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg></span>
+                        </a>
+                    </div>
+                    <span class="ed-member-role">Cellule Sponsoring</span>
+                    <h3 class="ed-member-name">SEKKAK Aya</h3>
+                </article>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- PIED DE PAGE -->
     <footer id="contact" class="ed-footer">
@@ -87,6 +364,20 @@
     </footer>
 
     <script src="js/script.js"></script>
-    <script src="js/membres.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const btns = document.querySelectorAll('.ed-filter-btn');
+        const sections = document.querySelectorAll('#membres-par-pole > section[data-pole]');
+        btns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+                btns.forEach(b => b.classList.toggle('active', b === btn));
+                sections.forEach(sec => {
+                    sec.style.display = (filter === 'all' || sec.dataset.pole === filter) ? '' : 'none';
+                });
+            });
+        });
+    });
+    </script>
 </body>
 </html>
