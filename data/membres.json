@@ -1,0 +1,118 @@
+{
+  "mandat": "2026",
+  "source": "assets_membres",
+  "membres": [
+    {
+      "nom": "DIALLO Mamadou Aliou",
+      "cellule": "Projets",
+      "annee": 2,
+      "photo": "assets_membres/Projet_Mamadou Aliou dialo (2eme annee).jpeg",
+      "linkedin": "https://www.linkedin.com/in/mamadou-aliou-diallo-742943352"
+    },
+    {
+      "nom": "EL-BOUKILI Mohamed",
+      "cellule": "Événement",
+      "annee": 1,
+      "photo": "assets_membres/Evenement_EL-BOUKILI Mohamed.jpeg",
+      "linkedin": null
+    },
+    {
+      "nom": "LHAMIDE El Mehdi",
+      "cellule": "Formation",
+      "annee": 1,
+      "photo": "assets_membres/Formation_EL MEHDI LHAMIDE.jpeg",
+      "linkedin": "https://ma.linkedin.com/in/el-mehdi-lhamide-26a151430"
+    },
+    {
+      "nom": "LARAICHI Imane",
+      "cellule": "Formation",
+      "annee": 1,
+      "photo": "assets_membres/Formation_Imane Laraichi.jpeg",
+      "linkedin": "https://www.linkedin.com/in/imane-laraichi-5a9377445"
+    },
+    {
+      "nom": "MAHJOUBI Hafsa",
+      "cellule": "Médias",
+      "annee": 1,
+      "photo": "assets_membres/Media_hafsa mahjoubi.jpeg",
+      "linkedin": "https://www.linkedin.com/in/hafsa-mahjoubi-8477aa3b3"
+    },
+    {
+      "nom": "LAASIKRI Najlae",
+      "cellule": "Médias",
+      "annee": 1,
+      "photo": "assets_membres/Media_LAASIKRI Najlae.jpeg",
+      "linkedin": "https://www.linkedin.com/in/najlae-laasikri-26332a2b5"
+    },
+    {
+      "nom": "MARZOUGUI Mohamed Amine",
+      "cellule": "Médias",
+      "annee": 1,
+      "photo": "assets_membres/Media_MARZOUGUI MOHAMED AMINE.jpeg",
+      "linkedin": "https://www.linkedin.com/in/mohamed-amine-marzougui-2a421835a"
+    },
+    {
+      "nom": "OOGAD Hiba",
+      "cellule": "Projets",
+      "annee": 1,
+      "photo": "assets_membres/Projet_Hiba oogad.jpeg",
+      "linkedin": "https://www.linkedin.com/in/hiba-oogad-911b50383"
+    },
+    {
+      "nom": "FILAL Rayhana",
+      "cellule": "Projets",
+      "annee": 1,
+      "photo": "assets_membres/Projet_Rayhana Filal.jpeg",
+      "linkedin": "https://www.linkedin.com/in/rayhana-filal-4003b3437"
+    },
+    {
+      "nom": "KHABOUCH Yasmine",
+      "cellule": "Projets",
+      "annee": 1,
+      "photo": "assets_membres/Projet_Yasmine Khabouch.jpeg",
+      "linkedin": "https://www.linkedin.com/in/yasmine-khabouch-139725327"
+    },
+    {
+      "nom": "RHAZAL Zaynab",
+      "cellule": "Projets",
+      "annee": 1,
+      "photo": "assets_membres/Projet_Zaynab Rhazal.jpeg",
+      "linkedin": "https://www.linkedin.com/in/zineb-rhazzal-751ab8399"
+    },
+    {
+      "nom": "SEKKAK Aya",
+      "cellule": "Sponsoring",
+      "annee": 1,
+      "photo": "assets_membres/Sponsoring_Aya sekkak.jpeg",
+      "linkedin": "https://www.linkedin.com/in/aya-sekkak-3bb908444"
+    },
+    {
+      "nom": "BENABDELLAH Taha",
+      "cellule": "Sponsoring",
+      "annee": 1,
+      "photo": "assets_membres/Sponsoring_benabdellah Taha.jpeg",
+      "linkedin": null
+    },
+    {
+      "nom": "FAOUZI Riyad",
+      "cellule": "Sponsoring",
+      "annee": 1,
+      "photo": "assets_membres/Sponsoring_Faouzi Riyad.jpeg",
+      "linkedin": "https://www.linkedin.com/in/riyad-faouzi"
+    },
+    {
+      "nom": "MACHRAA Manal",
+      "cellule": "Sponsoring",
+      "annee": 1,
+      "photo": "assets_membres/Sponsoring_Manal Machraa.jpeg",
+      "linkedin": "https://www.linkedin.com/in/manal-machraa-8b318330b/"
+    },
+    {
+      "nom": "AIT BENAAMER Zaynab",
+      "cellule": "Sponsoring",
+      "annee": 1,
+      "photo": "assets_membres/Sponsoring_zaynab ait benaamer.jpeg",
+      "linkedin": "https://www.linkedin.com/in/zaynab-ait-benaamer"
+    }
+  ]
+}
