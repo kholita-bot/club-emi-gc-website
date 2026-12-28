@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membres | Club EMI Génie Civil</title>
+    <meta name="description" content="Découvrez l'ensemble des membres du Club EMI Génie Civil organisés par pôles et cellules — mandat 2026.">
+    <meta property="og:title" content="Nos Membres — Club EMI Génie Civil">
+    <meta property="og:description" content="Les élèves-ingénieurs engagés au sein des pôles Projets, Événement, Formation, Médias et Sponsoring.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/photo-groupe.jpg">
+    <link rel="icon" type="image/png" href="assets/images/club_emi_genie_civil-removebg-preview.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home-editorial">
+
+    <!-- NAVIGATION -->
+    <nav class="ed-navbar" id="navbar">
+        <a href="index.html" class="ed-logo" aria-label="Club EMI Génie Civil - Accueil">
+            <img src="assets/images/club_emi_genie_civil-removebg-preview.png" alt="Logo Club EMI Génie Civil">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="bureau.html">Le Bureau</a></li>
+            <li><a href="membres.html" class="active">Membres</a></li>
+            <li><a href="activites.html">Activités</a></li>
+            <li><a href="ressources.html">Ressources</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="recrutement.html">Recrutement</a></li>
+            <li><a href="sponsoring.html" class="ed-nav-cta">Sponsoring</a></li>
+        </ul>
+    </nav>
+
+    <!-- EN-TÊTE -->
+    <header class="ed-page-header">
+        <div class="ed-container">
+            <div class="ed-page-header-grid">
+                <h1 class="ed-page-title">Nos membres</h1>
+                <p class="ed-page-lead">
+                    Mandat 2026 — <span id="membres-total-count">19 membres</span> engagés au sein des différentes cellules du Club EMI Génie Civil.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTIONS REGROUPÉES PAR PÔLE / CELLULE (alimentées par data/membres.json) -->
+    <main id="membres-par-pole"></main>
+
+    <!-- PIED DE PAGE -->
+    <footer id="contact" class="ed-footer">
+        <div class="ed-container">
+            <div class="ed-footer-grid">
+                <div>
+                    <span class="mono-label">Partenariats</span>
+                    <h2>Devenir Sponsor</h2>
+                    <p class="ed-footer-lead">
+                        Associez votre entreprise à la formation des ingénieurs civils de l'École Mohammadia d'Ingénieurs et rencontrez vos futurs talents lors de nos événements majeurs.
+                    </p>
+                    <a href="sponsoring.html" class="ed-btn-primary">Découvrir les partenariats</a>
+                </div>
+
+                <div class="ed-footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>École Mohammadia d'Ingénieurs</li>
+                        <li>Avenue Ibn Sina, Agdal, Rabat</li>
+                        <li><a href="mailto:emicivilclub@gmail.com">emicivilclub@gmail.com</a></li>
+                        <li><a href="tel:+212602157840">+212 602 15 78 40</a></li>
+                        <li><a href="tel:+212634820178">+212 634 82 01 78</a></li>
+                        <li><a href="tel:+212674313251">+212 674 31 32 51</a></li>
+                    </ul>
+                    <div class="ed-social">
+                        <a href="https://www.linkedin.com/company/clubgeniecivilemi/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://www.instagram.com/clubemigeniecivil/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ed-copyright">
+                <span>&copy; 2026 CLUB EMI GÉNIE CIVIL</span>
+                <span>TOUS DROITS RÉSERVÉS</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/membres.js"></script>
+</body>
+</html>

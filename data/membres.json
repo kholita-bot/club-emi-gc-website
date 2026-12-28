@@ -3,18 +3,25 @@
   "source": "assets_membres",
   "membres": [
     {
-      "nom": "DIALLO Mamadou Aliou",
-      "cellule": "Projets",
-      "annee": 2,
-      "photo": "assets_membres/Projet_Mamadou Aliou dialo (2eme annee).jpeg",
-      "linkedin": "https://www.linkedin.com/in/mamadou-aliou-diallo-742943352"
-    },
-    {
       "nom": "EL-BOUKILI Mohamed",
       "cellule": "Événement",
       "annee": 1,
       "photo": "assets_membres/Evenement_EL-BOUKILI Mohamed.jpeg",
-      "linkedin": null
+      "linkedin": "https://www.linkedin.com/in/mohamed-el-boukili-698340426"
+    },
+    {
+      "nom": "GHARIB Mohcine",
+      "cellule": "Événement",
+      "annee": 1,
+      "photo": "assets_membres/Evenement_Gharib mohcine.jpeg",
+      "linkedin": "https://www.linkedin.com/in/mohcine-gharib-2760903ab"
+    },
+    {
+      "nom": "MADDAH Oumaima",
+      "cellule": "Événement",
+      "annee": 1,
+      "photo": "assets_membres/Evenement_MADDAH OUMAIMA.jpeg",
+      "linkedin": "https://www.linkedin.com/in/oumaima-maddah-195b09438"
     },
     {
       "nom": "LHAMIDE El Mehdi",
@@ -50,6 +57,20 @@
       "annee": 1,
       "photo": "assets_membres/Media_MARZOUGUI MOHAMED AMINE.jpeg",
       "linkedin": "https://www.linkedin.com/in/mohamed-amine-marzougui-2a421835a"
+    },
+    {
+      "nom": "DIALLO Mamadou Aliou",
+      "cellule": "Projets",
+      "annee": 2,
+      "photo": "assets_membres/Projet_Mamadou Aliou dialo (2eme annee).jpeg",
+      "linkedin": "https://www.linkedin.com/in/mamadou-aliou-diallo-742943352"
+    },
+    {
+      "nom": "KANOUTÉ Apsatou",
+      "cellule": "Projets",
+      "annee": 1,
+      "photo": "assets_membres/Projet_Apsatou kanoute.jpeg",
+      "linkedin": "https://www.linkedin.com/in/apsatou-kanouté-22a823391"
     },
     {
       "nom": "OOGAD Hiba",
